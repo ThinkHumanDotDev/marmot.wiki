@@ -20,6 +20,7 @@
 - [Organizations and members](Organizations-and-Members)
 - [Integrations](Integrations)
 - [Import and export](Import-and-Export)
+- [CLI and monitors as code](CLI)
 
 **Change it**
 
