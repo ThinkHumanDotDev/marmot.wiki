@@ -21,6 +21,7 @@
 - [Integrations](Integrations)
 - [Import and export](Import-and-Export)
 - [CLI and monitors as code](CLI)
+- [GitHub Action](GitHub-Action)
 
 **Change it**
 
