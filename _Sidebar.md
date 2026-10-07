@@ -19,6 +19,7 @@
 - [Maintenance](Maintenance)
 - [Organizations and members](Organizations-and-Members)
 - [Integrations](Integrations)
+- [MCP server for AI agents](MCP)
 - [Import and export](Import-and-Export)
 - [CLI and monitors as code](CLI)
 - [GitHub Action](GitHub-Action)
