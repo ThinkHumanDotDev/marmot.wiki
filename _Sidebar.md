@@ -10,6 +10,7 @@
 - [Security](Security)
 - [Telemetry](Telemetry)
 - [Billing](Billing)
+- [Demo mode](Demo-Mode)
 
 **Use it**
 
