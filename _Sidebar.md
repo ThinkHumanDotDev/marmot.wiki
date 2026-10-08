@@ -5,6 +5,7 @@
 - [Getting started](Getting-Started)
 - [Configuration](Configuration)
 - [Deployment](Deployment)
+- [Kubernetes](Kubernetes)
 - [Single sign-on](Single-Sign-On)
 - [Security](Security)
 - [Telemetry](Telemetry)
