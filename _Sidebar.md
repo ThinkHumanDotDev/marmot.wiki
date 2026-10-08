@@ -14,6 +14,7 @@
 
 - [Monitors](Monitors)
 - [Monitor types](Monitor-Types)
+- [Probe locations](Probe-Locations)
 - [Notifications](Notifications)
 - [Status pages](Status-Pages)
 - [Maintenance](Maintenance)
